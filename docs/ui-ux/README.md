@@ -1,13 +1,16 @@
-# UI/UX Design - AutoPulse AI
+# UI/UX Design - AutoPulse AI (Sprint 1)
 
 ## Goal
 Make car service booking simple and clear.
 
-## Design choices
-- Blue to purple gradient for main buttons
-- Card layout for features
-- Sign In / Create Account tabs
-- Light and dark mode
-
 ## Screens
-Screenshots are in this folder.
+
+### Login
+![Login](../../login.png)
+
+### Car Profile
+![Car Profile](../../carprofile.png)
+![Car Profile 2](../../car-profile2.png)
+
+### Recommendation
+![Recommendation](../../recommendation.png)
