@@ -5,12 +5,7 @@ Make car service booking simple and clear.
 
 ## Screens
 
-### Login
-![Login](../../login.png)
-
-### Car Profile
-![Car Profile](../../carprofile.png)
-![Car Profile 2](../../car-profile2.png)
-
-### Recommendation
-![Recommendation](../../recommendation.png)
+![Login](login.png)
+![Car Profile](carprofile.png)
+![Car Profile 2](car-profile2.png)
+![Recommendation](recommendation.png)
